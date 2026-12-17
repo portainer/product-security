@@ -1,0 +1,1028 @@
+{
+  "@context": "https://openvex.dev/ns/v0.2.0",
+  "@id": "https://github.com/portainer/product-security/vex/2.45/portainer.openvex.json",
+  "author": "security@portainer.io",
+  "timestamp": "2026-12-17T00:00:00Z",
+  "version": 4,
+  "statements": [
+    {
+      "vulnerability": {
+        "name": "CVE-2026-34040",
+        "aliases": [
+          "GHSA-x744-4wpc-v9h2",
+          "GO-2026-4887"
+        ]
+      },
+      "timestamp": "2026-12-08T00:00:00Z",
+      "products": [
+        {
+          "@id": "pkg:docker/portainer/portainer-ce"
+        },
+        {
+          "@id": "pkg:docker/portainer/portainer-ee"
+        },
+        {
+          "@id": "pkg:docker/portainer/agent"
+        },
+        {
+          "@id": "pkg:docker/portainer/compose-unpacker"
+        },
+        {
+          "@id": "pkg:docker/portainer/portainer-updater"
+        },
+        {
+          "@id": "pkg:docker/portainerci/portainer-ce"
+        },
+        {
+          "@id": "pkg:docker/portainerci/portainer-ee"
+        },
+        {
+          "@id": "pkg:docker/portainerci/agent"
+        },
+        {
+          "@id": "pkg:docker/portainerci/compose-unpacker"
+        },
+        {
+          "@id": "pkg:docker/portainerci/portainer-updater"
+        },
+        {
+          "@id": "pkg:oci/portainer-ce?repository_url=index.docker.io%2Fportainer%2Fportainer-ce"
+        },
+        {
+          "@id": "pkg:oci/portainer-ee?repository_url=index.docker.io%2Fportainer%2Fportainer-ee"
+        },
+        {
+          "@id": "pkg:oci/agent?repository_url=index.docker.io%2Fportainer%2Fagent"
+        },
+        {
+          "@id": "pkg:oci/compose-unpacker?repository_url=index.docker.io%2Fportainer%2Fcompose-unpacker"
+        },
+        {
+          "@id": "pkg:oci/portainer-updater?repository_url=index.docker.io%2Fportainer%2Fportainer-updater"
+        },
+        {
+          "@id": "pkg:oci/portainer-ce?repository_url=index.docker.io%2Fportainerci%2Fportainer-ce"
+        },
+        {
+          "@id": "pkg:oci/portainer-ee?repository_url=index.docker.io%2Fportainerci%2Fportainer-ee"
+        },
+        {
+          "@id": "pkg:oci/agent?repository_url=index.docker.io%2Fportainerci%2Fagent"
+        },
+        {
+          "@id": "pkg:oci/compose-unpacker?repository_url=index.docker.io%2Fportainerci%2Fcompose-unpacker"
+        },
+        {
+          "@id": "pkg:oci/portainer-updater?repository_url=index.docker.io%2Fportainerci%2Fportainer-updater"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "CVE-2026-34040 affects the Docker Engine daemon (github.com/docker/docker). Portainer links only the Docker Engine API client and type packages from github.com/docker/docker (client, api/types/*, pkg/stdcopy, pkg/jsonmessage, registry and similar helpers). None of the Docker daemon packages (daemon, libnetwork, plugin, pkg/authorization, container) are compiled into this image; govulncheck reports no vulnerable package imported. The vulnerable code is the daemon's AuthZ plugin request handling (oversized request bodies). This advisory concerns the Docker daemon. Whether a host is affected depends on the Docker Engine version installed on it, which Portainer does not ship; keep Docker Engine patched."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-41567",
+        "aliases": [
+          "GHSA-x86f-5xw2-fm2r",
+          "GO-2026-5746"
+        ]
+      },
+      "timestamp": "2026-12-08T00:00:00Z",
+      "products": [
+        {
+          "@id": "pkg:docker/portainer/portainer-ce"
+        },
+        {
+          "@id": "pkg:docker/portainer/portainer-ee"
+        },
+        {
+          "@id": "pkg:docker/portainer/agent"
+        },
+        {
+          "@id": "pkg:docker/portainer/compose-unpacker"
+        },
+        {
+          "@id": "pkg:docker/portainer/portainer-updater"
+        },
+        {
+          "@id": "pkg:docker/portainerci/portainer-ce"
+        },
+        {
+          "@id": "pkg:docker/portainerci/portainer-ee"
+        },
+        {
+          "@id": "pkg:docker/portainerci/agent"
+        },
+        {
+          "@id": "pkg:docker/portainerci/compose-unpacker"
+        },
+        {
+          "@id": "pkg:docker/portainerci/portainer-updater"
+        },
+        {
+          "@id": "pkg:oci/portainer-ce?repository_url=index.docker.io%2Fportainer%2Fportainer-ce"
+        },
+        {
+          "@id": "pkg:oci/portainer-ee?repository_url=index.docker.io%2Fportainer%2Fportainer-ee"
+        },
+        {
+          "@id": "pkg:oci/agent?repository_url=index.docker.io%2Fportainer%2Fagent"
+        },
+        {
+          "@id": "pkg:oci/compose-unpacker?repository_url=index.docker.io%2Fportainer%2Fcompose-unpacker"
+        },
+        {
+          "@id": "pkg:oci/portainer-updater?repository_url=index.docker.io%2Fportainer%2Fportainer-updater"
+        },
+        {
+          "@id": "pkg:oci/portainer-ce?repository_url=index.docker.io%2Fportainerci%2Fportainer-ce"
+        },
+        {
+          "@id": "pkg:oci/portainer-ee?repository_url=index.docker.io%2Fportainerci%2Fportainer-ee"
+        },
+        {
+          "@id": "pkg:oci/agent?repository_url=index.docker.io%2Fportainerci%2Fagent"
+        },
+        {
+          "@id": "pkg:oci/compose-unpacker?repository_url=index.docker.io%2Fportainerci%2Fcompose-unpacker"
+        },
+        {
+          "@id": "pkg:oci/portainer-updater?repository_url=index.docker.io%2Fportainerci%2Fportainer-updater"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "CVE-2026-41567 affects the Docker Engine daemon (github.com/docker/docker). Portainer links only the Docker Engine API client and type packages from github.com/docker/docker (client, api/types/*, pkg/stdcopy, pkg/jsonmessage, registry and similar helpers). None of the Docker daemon packages (daemon, libnetwork, plugin, pkg/authorization, container) are compiled into this image; govulncheck reports no vulnerable package imported. The vulnerable code is the daemon's handling of compressed archives on PUT /containers/{id}/archive. Portainer can relay that API call to a Docker Engine for users granted the container archive operation, but the flaw is triggered and executed in the engine, not in this image. This advisory concerns the Docker daemon. Whether a host is affected depends on the Docker Engine version installed on it, which Portainer does not ship; keep Docker Engine patched."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-42306",
+        "aliases": [
+          "GHSA-rg2x-37c3-w2rh",
+          "GO-2026-5617"
+        ]
+      },
+      "timestamp": "2026-12-08T00:00:00Z",
+      "products": [
+        {
+          "@id": "pkg:docker/portainer/portainer-ce"
+        },
+        {
+          "@id": "pkg:docker/portainer/portainer-ee"
+        },
+        {
+          "@id": "pkg:docker/portainer/agent"
+        },
+        {
+          "@id": "pkg:docker/portainer/compose-unpacker"
+        },
+        {
+          "@id": "pkg:docker/portainer/portainer-updater"
+        },
+        {
+          "@id": "pkg:docker/portainerci/portainer-ce"
+        },
+        {
+          "@id": "pkg:docker/portainerci/portainer-ee"
+        },
+        {
+          "@id": "pkg:docker/portainerci/agent"
+        },
+        {
+          "@id": "pkg:docker/portainerci/compose-unpacker"
+        },
+        {
+          "@id": "pkg:docker/portainerci/portainer-updater"
+        },
+        {
+          "@id": "pkg:oci/portainer-ce?repository_url=index.docker.io%2Fportainer%2Fportainer-ce"
+        },
+        {
+          "@id": "pkg:oci/portainer-ee?repository_url=index.docker.io%2Fportainer%2Fportainer-ee"
+        },
+        {
+          "@id": "pkg:oci/agent?repository_url=index.docker.io%2Fportainer%2Fagent"
+        },
+        {
+          "@id": "pkg:oci/compose-unpacker?repository_url=index.docker.io%2Fportainer%2Fcompose-unpacker"
+        },
+        {
+          "@id": "pkg:oci/portainer-updater?repository_url=index.docker.io%2Fportainer%2Fportainer-updater"
+        },
+        {
+          "@id": "pkg:oci/portainer-ce?repository_url=index.docker.io%2Fportainerci%2Fportainer-ce"
+        },
+        {
+          "@id": "pkg:oci/portainer-ee?repository_url=index.docker.io%2Fportainerci%2Fportainer-ee"
+        },
+        {
+          "@id": "pkg:oci/agent?repository_url=index.docker.io%2Fportainerci%2Fagent"
+        },
+        {
+          "@id": "pkg:oci/compose-unpacker?repository_url=index.docker.io%2Fportainerci%2Fcompose-unpacker"
+        },
+        {
+          "@id": "pkg:oci/portainer-updater?repository_url=index.docker.io%2Fportainerci%2Fportainer-updater"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "CVE-2026-42306 affects the Docker Engine daemon (github.com/docker/docker). Portainer links only the Docker Engine API client and type packages from github.com/docker/docker (client, api/types/*, pkg/stdcopy, pkg/jsonmessage, registry and similar helpers). None of the Docker daemon packages (daemon, libnetwork, plugin, pkg/authorization, container) are compiled into this image; govulncheck reports no vulnerable package imported. The vulnerable code is the daemon's bind-mount setup for docker cp. This advisory concerns the Docker daemon. Whether a host is affected depends on the Docker Engine version installed on it, which Portainer does not ship; keep Docker Engine patched."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-41568",
+        "aliases": [
+          "GHSA-vp62-88p7-qqf5",
+          "GO-2026-5668"
+        ]
+      },
+      "timestamp": "2026-12-08T00:00:00Z",
+      "products": [
+        {
+          "@id": "pkg:docker/portainer/portainer-ce"
+        },
+        {
+          "@id": "pkg:docker/portainer/portainer-ee"
+        },
+        {
+          "@id": "pkg:docker/portainer/agent"
+        },
+        {
+          "@id": "pkg:docker/portainer/compose-unpacker"
+        },
+        {
+          "@id": "pkg:docker/portainer/portainer-updater"
+        },
+        {
+          "@id": "pkg:docker/portainerci/portainer-ce"
+        },
+        {
+          "@id": "pkg:docker/portainerci/portainer-ee"
+        },
+        {
+          "@id": "pkg:docker/portainerci/agent"
+        },
+        {
+          "@id": "pkg:docker/portainerci/compose-unpacker"
+        },
+        {
+          "@id": "pkg:docker/portainerci/portainer-updater"
+        },
+        {
+          "@id": "pkg:oci/portainer-ce?repository_url=index.docker.io%2Fportainer%2Fportainer-ce"
+        },
+        {
+          "@id": "pkg:oci/portainer-ee?repository_url=index.docker.io%2Fportainer%2Fportainer-ee"
+        },
+        {
+          "@id": "pkg:oci/agent?repository_url=index.docker.io%2Fportainer%2Fagent"
+        },
+        {
+          "@id": "pkg:oci/compose-unpacker?repository_url=index.docker.io%2Fportainer%2Fcompose-unpacker"
+        },
+        {
+          "@id": "pkg:oci/portainer-updater?repository_url=index.docker.io%2Fportainer%2Fportainer-updater"
+        },
+        {
+          "@id": "pkg:oci/portainer-ce?repository_url=index.docker.io%2Fportainerci%2Fportainer-ce"
+        },
+        {
+          "@id": "pkg:oci/portainer-ee?repository_url=index.docker.io%2Fportainerci%2Fportainer-ee"
+        },
+        {
+          "@id": "pkg:oci/agent?repository_url=index.docker.io%2Fportainerci%2Fagent"
+        },
+        {
+          "@id": "pkg:oci/compose-unpacker?repository_url=index.docker.io%2Fportainerci%2Fcompose-unpacker"
+        },
+        {
+          "@id": "pkg:oci/portainer-updater?repository_url=index.docker.io%2Fportainerci%2Fportainer-updater"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "CVE-2026-41568 affects the Docker Engine daemon (github.com/docker/docker). Portainer links only the Docker Engine API client and type packages from github.com/docker/docker (client, api/types/*, pkg/stdcopy, pkg/jsonmessage, registry and similar helpers). None of the Docker daemon packages (daemon, libnetwork, plugin, pkg/authorization, container) are compiled into this image; govulncheck reports no vulnerable package imported. The vulnerable code is the daemon's mountpoint creation for docker cp. This advisory concerns the Docker daemon. Whether a host is affected depends on the Docker Engine version installed on it, which Portainer does not ship; keep Docker Engine patched."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-33997",
+        "aliases": [
+          "GHSA-pxq6-2prw-chj9",
+          "GO-2026-4883"
+        ]
+      },
+      "timestamp": "2026-12-08T00:00:00Z",
+      "products": [
+        {
+          "@id": "pkg:docker/portainer/portainer-ce"
+        },
+        {
+          "@id": "pkg:docker/portainer/portainer-ee"
+        },
+        {
+          "@id": "pkg:docker/portainer/agent"
+        },
+        {
+          "@id": "pkg:docker/portainer/compose-unpacker"
+        },
+        {
+          "@id": "pkg:docker/portainer/portainer-updater"
+        },
+        {
+          "@id": "pkg:docker/portainerci/portainer-ce"
+        },
+        {
+          "@id": "pkg:docker/portainerci/portainer-ee"
+        },
+        {
+          "@id": "pkg:docker/portainerci/agent"
+        },
+        {
+          "@id": "pkg:docker/portainerci/compose-unpacker"
+        },
+        {
+          "@id": "pkg:docker/portainerci/portainer-updater"
+        },
+        {
+          "@id": "pkg:oci/portainer-ce?repository_url=index.docker.io%2Fportainer%2Fportainer-ce"
+        },
+        {
+          "@id": "pkg:oci/portainer-ee?repository_url=index.docker.io%2Fportainer%2Fportainer-ee"
+        },
+        {
+          "@id": "pkg:oci/agent?repository_url=index.docker.io%2Fportainer%2Fagent"
+        },
+        {
+          "@id": "pkg:oci/compose-unpacker?repository_url=index.docker.io%2Fportainer%2Fcompose-unpacker"
+        },
+        {
+          "@id": "pkg:oci/portainer-updater?repository_url=index.docker.io%2Fportainer%2Fportainer-updater"
+        },
+        {
+          "@id": "pkg:oci/portainer-ce?repository_url=index.docker.io%2Fportainerci%2Fportainer-ce"
+        },
+        {
+          "@id": "pkg:oci/portainer-ee?repository_url=index.docker.io%2Fportainerci%2Fportainer-ee"
+        },
+        {
+          "@id": "pkg:oci/agent?repository_url=index.docker.io%2Fportainerci%2Fagent"
+        },
+        {
+          "@id": "pkg:oci/compose-unpacker?repository_url=index.docker.io%2Fportainerci%2Fcompose-unpacker"
+        },
+        {
+          "@id": "pkg:oci/portainer-updater?repository_url=index.docker.io%2Fportainerci%2Fportainer-updater"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "CVE-2026-33997 affects the Docker Engine daemon (github.com/docker/docker). Portainer links only the Docker Engine API client and type packages from github.com/docker/docker (client, api/types/*, pkg/stdcopy, pkg/jsonmessage, registry and similar helpers). None of the Docker daemon packages (daemon, libnetwork, plugin, pkg/authorization, container) are compiled into this image; govulncheck reports no vulnerable package imported. The vulnerable code is the daemon's plugin privilege comparison during plugin install. This advisory concerns the Docker daemon. Whether a host is affected depends on the Docker Engine version installed on it, which Portainer does not ship; keep Docker Engine patched."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-92542",
+        "aliases": [
+          "GHSA-6m9p-4h64-m6vh",
+          "GO-2026-7067"
+        ]
+      },
+      "timestamp": "2026-12-08T00:00:00Z",
+      "products": [
+        {
+          "@id": "pkg:docker/portainer/portainer-ce"
+        },
+        {
+          "@id": "pkg:docker/portainer/portainer-ee"
+        },
+        {
+          "@id": "pkg:docker/portainer/agent"
+        },
+        {
+          "@id": "pkg:docker/portainer/compose-unpacker"
+        },
+        {
+          "@id": "pkg:docker/portainer/portainer-updater"
+        },
+        {
+          "@id": "pkg:docker/portainerci/portainer-ce"
+        },
+        {
+          "@id": "pkg:docker/portainerci/portainer-ee"
+        },
+        {
+          "@id": "pkg:docker/portainerci/agent"
+        },
+        {
+          "@id": "pkg:docker/portainerci/compose-unpacker"
+        },
+        {
+          "@id": "pkg:docker/portainerci/portainer-updater"
+        },
+        {
+          "@id": "pkg:oci/portainer-ce?repository_url=index.docker.io%2Fportainer%2Fportainer-ce"
+        },
+        {
+          "@id": "pkg:oci/portainer-ee?repository_url=index.docker.io%2Fportainer%2Fportainer-ee"
+        },
+        {
+          "@id": "pkg:oci/agent?repository_url=index.docker.io%2Fportainer%2Fagent"
+        },
+        {
+          "@id": "pkg:oci/compose-unpacker?repository_url=index.docker.io%2Fportainer%2Fcompose-unpacker"
+        },
+        {
+          "@id": "pkg:oci/portainer-updater?repository_url=index.docker.io%2Fportainer%2Fportainer-updater"
+        },
+        {
+          "@id": "pkg:oci/portainer-ce?repository_url=index.docker.io%2Fportainerci%2Fportainer-ce"
+        },
+        {
+          "@id": "pkg:oci/portainer-ee?repository_url=index.docker.io%2Fportainerci%2Fportainer-ee"
+        },
+        {
+          "@id": "pkg:oci/agent?repository_url=index.docker.io%2Fportainerci%2Fagent"
+        },
+        {
+          "@id": "pkg:oci/compose-unpacker?repository_url=index.docker.io%2Fportainerci%2Fcompose-unpacker"
+        },
+        {
+          "@id": "pkg:oci/portainer-updater?repository_url=index.docker.io%2Fportainerci%2Fportainer-updater"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "CVE-2026-92542 affects the Docker Engine daemon (github.com/docker/docker). Portainer links only the Docker Engine API client and type packages from github.com/docker/docker (client, api/types/*, pkg/stdcopy, pkg/jsonmessage, registry and similar helpers). None of the Docker daemon packages (daemon, libnetwork, plugin, pkg/authorization, container) are compiled into this image; govulncheck reports no vulnerable package imported. The vulnerable code is the daemon's Swarm overlay-network encryption firewall rules. This advisory concerns the Docker daemon. Whether a host is affected depends on the Docker Engine version installed on it, which Portainer does not ship; keep Docker Engine patched."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-17106",
+        "aliases": [
+          "GHSA-hfg8-hc9c-6c3h",
+          "GO-2026-6253"
+        ]
+      },
+      "timestamp": "2026-12-08T00:00:00Z",
+      "products": [
+        {
+          "@id": "pkg:docker/portainer/portainer-ce"
+        },
+        {
+          "@id": "pkg:docker/portainer/portainer-ee"
+        },
+        {
+          "@id": "pkg:docker/portainer/agent"
+        },
+        {
+          "@id": "pkg:docker/portainer/compose-unpacker"
+        },
+        {
+          "@id": "pkg:docker/portainerci/portainer-ce"
+        },
+        {
+          "@id": "pkg:docker/portainerci/portainer-ee"
+        },
+        {
+          "@id": "pkg:docker/portainerci/agent"
+        },
+        {
+          "@id": "pkg:docker/portainerci/compose-unpacker"
+        },
+        {
+          "@id": "pkg:oci/portainer-ce?repository_url=index.docker.io%2Fportainer%2Fportainer-ce"
+        },
+        {
+          "@id": "pkg:oci/portainer-ee?repository_url=index.docker.io%2Fportainer%2Fportainer-ee"
+        },
+        {
+          "@id": "pkg:oci/agent?repository_url=index.docker.io%2Fportainer%2Fagent"
+        },
+        {
+          "@id": "pkg:oci/compose-unpacker?repository_url=index.docker.io%2Fportainer%2Fcompose-unpacker"
+        },
+        {
+          "@id": "pkg:oci/portainer-ce?repository_url=index.docker.io%2Fportainerci%2Fportainer-ce"
+        },
+        {
+          "@id": "pkg:oci/portainer-ee?repository_url=index.docker.io%2Fportainerci%2Fportainer-ee"
+        },
+        {
+          "@id": "pkg:oci/agent?repository_url=index.docker.io%2Fportainerci%2Fagent"
+        },
+        {
+          "@id": "pkg:oci/compose-unpacker?repository_url=index.docker.io%2Fportainerci%2Fcompose-unpacker"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "impact_statement": "CVE-2026-17106 is a path traversal in the tar extraction routines of github.com/moby/go-archive (Unpack, UnpackLayer, Untar, UntarUncompressed, ApplyLayer, and CopyTo, which calls them). This image links the module but never extracts archives with it. Portainer's own use (agent) only builds a tar with CopyInfoSourcePath and TarResource to upload files to a container. The only linked callers of the extraction routines are the docker cp and compose cp copy-from-container paths and the compose bridge command; Portainer calls none of them (it uses the Compose service's Build, Create, Down, List, Ps, Pull, RunOneOffContainer and Up). The Go vulnerability database lists this advisory for the whole module, so govulncheck cannot confirm reachability at function level; this assessment comes from a review of every linked caller. govulncheck may report a call path into CopyTo that runs from an unrelated golang.org/x/sync/errgroup.Go caller (for example Prometheus TSDB shutdown) into the Compose copy closure; this is a call-graph imprecision where function values passed to errgroup.Go are merged, not a real execution path."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-85747",
+        "aliases": [
+          "GHSA-685w-q87j-wqw3",
+          "GO-2026-6778"
+        ]
+      },
+      "timestamp": "2026-12-08T00:00:00Z",
+      "products": [
+        {
+          "@id": "pkg:docker/portainer/portainer-ce"
+        },
+        {
+          "@id": "pkg:docker/portainer/portainer-ee"
+        },
+        {
+          "@id": "pkg:docker/portainer/agent"
+        },
+        {
+          "@id": "pkg:docker/portainer/compose-unpacker"
+        },
+        {
+          "@id": "pkg:docker/portainerci/portainer-ce"
+        },
+        {
+          "@id": "pkg:docker/portainerci/portainer-ee"
+        },
+        {
+          "@id": "pkg:docker/portainerci/agent"
+        },
+        {
+          "@id": "pkg:docker/portainerci/compose-unpacker"
+        },
+        {
+          "@id": "pkg:oci/portainer-ce?repository_url=index.docker.io%2Fportainer%2Fportainer-ce"
+        },
+        {
+          "@id": "pkg:oci/portainer-ee?repository_url=index.docker.io%2Fportainer%2Fportainer-ee"
+        },
+        {
+          "@id": "pkg:oci/agent?repository_url=index.docker.io%2Fportainer%2Fagent"
+        },
+        {
+          "@id": "pkg:oci/compose-unpacker?repository_url=index.docker.io%2Fportainer%2Fcompose-unpacker"
+        },
+        {
+          "@id": "pkg:oci/portainer-ce?repository_url=index.docker.io%2Fportainerci%2Fportainer-ce"
+        },
+        {
+          "@id": "pkg:oci/portainer-ee?repository_url=index.docker.io%2Fportainerci%2Fportainer-ee"
+        },
+        {
+          "@id": "pkg:oci/agent?repository_url=index.docker.io%2Fportainerci%2Fagent"
+        },
+        {
+          "@id": "pkg:oci/compose-unpacker?repository_url=index.docker.io%2Fportainerci%2Fcompose-unpacker"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "impact_statement": "CVE-2026-85747 is a missing digest check in (*manifests).Get in github.com/docker/distribution/registry/client. Portainer does not import the module directly; registry/client is linked transitively through github.com/docker/cli and github.com/docker/docker/registry for registry authentication helpers. govulncheck call-graph analysis confirms the vulnerable manifest Get path is never reached."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2024-33662",
+        "aliases": [
+          "GHSA-9mjw-79r6-c9m8",
+          "GO-2024-3172"
+        ]
+      },
+      "timestamp": "2026-12-08T00:00:00Z",
+      "products": [
+        {
+          "@id": "pkg:docker/portainer/portainer-ce"
+        },
+        {
+          "@id": "pkg:docker/portainerci/portainer-ce"
+        },
+        {
+          "@id": "pkg:oci/portainer-ce?repository_url=index.docker.io%2Fportainer%2Fportainer-ce"
+        },
+        {
+          "@id": "pkg:oci/portainer-ce?repository_url=index.docker.io%2Fportainerci%2Fportainer-ce"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "CVE-2024-33662 (AesEncrypt algorithm misuse) was fixed in Portainer 2.20.2. The scanner matches it because the github.com/portainer/portainer main module carries a 0.0.0 pseudo-version. This release encrypts with AES-256-GCM (aesEncryptGCM / aesEncryptGCMFIPS in api/crypto/aes.go), so the vulnerable code is not present."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2024-29296",
+        "aliases": [
+          "GHSA-87x6-8m9v-g8c2",
+          "GO-2026-6619"
+        ]
+      },
+      "timestamp": "2026-12-08T00:00:00Z",
+      "products": [
+        {
+          "@id": "pkg:docker/portainer/portainer-ce"
+        },
+        {
+          "@id": "pkg:docker/portainerci/portainer-ce"
+        },
+        {
+          "@id": "pkg:oci/portainer-ce?repository_url=index.docker.io%2Fportainer%2Fportainer-ce"
+        },
+        {
+          "@id": "pkg:oci/portainer-ce?repository_url=index.docker.io%2Fportainerci%2Fportainer-ce"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "CVE-2024-29296 (username enumeration via authentication response timing) was fixed in Portainer 2.20.2. The scanner matches it because the github.com/portainer/portainer main module carries a 0.0.0 pseudo-version. This release contains the fix: internal and LDAP authentication run against a placeholder user when the username does not exist (api/http/handler/auth/authenticate.go, api/ldap/ldap.go)."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-33747",
+        "aliases": [
+          "GHSA-4c29-8rgm-jvjj",
+          "GO-2026-4858"
+        ]
+      },
+      "timestamp": "2026-12-08T00:00:00Z",
+      "products": [
+        {
+          "@id": "pkg:docker/portainer/portainer-ce"
+        },
+        {
+          "@id": "pkg:docker/portainer/portainer-ee"
+        },
+        {
+          "@id": "pkg:docker/portainer/agent"
+        },
+        {
+          "@id": "pkg:docker/portainer/compose-unpacker"
+        },
+        {
+          "@id": "pkg:docker/portainerci/portainer-ce"
+        },
+        {
+          "@id": "pkg:docker/portainerci/portainer-ee"
+        },
+        {
+          "@id": "pkg:docker/portainerci/agent"
+        },
+        {
+          "@id": "pkg:docker/portainerci/compose-unpacker"
+        },
+        {
+          "@id": "pkg:oci/portainer-ce?repository_url=index.docker.io%2Fportainer%2Fportainer-ce"
+        },
+        {
+          "@id": "pkg:oci/portainer-ee?repository_url=index.docker.io%2Fportainer%2Fportainer-ee"
+        },
+        {
+          "@id": "pkg:oci/agent?repository_url=index.docker.io%2Fportainer%2Fagent"
+        },
+        {
+          "@id": "pkg:oci/compose-unpacker?repository_url=index.docker.io%2Fportainer%2Fcompose-unpacker"
+        },
+        {
+          "@id": "pkg:oci/portainer-ce?repository_url=index.docker.io%2Fportainerci%2Fportainer-ce"
+        },
+        {
+          "@id": "pkg:oci/portainer-ee?repository_url=index.docker.io%2Fportainerci%2Fportainer-ee"
+        },
+        {
+          "@id": "pkg:oci/agent?repository_url=index.docker.io%2Fportainerci%2Fagent"
+        },
+        {
+          "@id": "pkg:oci/compose-unpacker?repository_url=index.docker.io%2Fportainerci%2Fcompose-unpacker"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "CVE-2026-33747 lets a custom BuildKit frontend make buildkitd write files outside its state directory. The flaw is in the buildkitd daemon. Portainer uses BuildKit only as a client: the BuildKit packages linked into this image are the client, session, LLB definition and protocol-type packages, pulled in by github.com/docker/compose/v2. When a Compose stack with a build section is deployed, the build runs in the BuildKit builder of the target Docker Engine, not in this image. None of the BuildKit daemon packages (solver/llbsolver/ops, source/git, source/http, executor, frontend gateway server) are compiled into this image. Whether a host is affected depends on the BuildKit version in its Docker Engine, which Portainer does not ship; keep Docker Engine patched."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-33748",
+        "aliases": [
+          "GHSA-4vrq-3vrq-g6gg",
+          "GO-2026-4859"
+        ]
+      },
+      "timestamp": "2026-12-08T00:00:00Z",
+      "products": [
+        {
+          "@id": "pkg:docker/portainer/portainer-ce"
+        },
+        {
+          "@id": "pkg:docker/portainer/portainer-ee"
+        },
+        {
+          "@id": "pkg:docker/portainer/agent"
+        },
+        {
+          "@id": "pkg:docker/portainer/compose-unpacker"
+        },
+        {
+          "@id": "pkg:docker/portainerci/portainer-ce"
+        },
+        {
+          "@id": "pkg:docker/portainerci/portainer-ee"
+        },
+        {
+          "@id": "pkg:docker/portainerci/agent"
+        },
+        {
+          "@id": "pkg:docker/portainerci/compose-unpacker"
+        },
+        {
+          "@id": "pkg:oci/portainer-ce?repository_url=index.docker.io%2Fportainer%2Fportainer-ce"
+        },
+        {
+          "@id": "pkg:oci/portainer-ee?repository_url=index.docker.io%2Fportainer%2Fportainer-ee"
+        },
+        {
+          "@id": "pkg:oci/agent?repository_url=index.docker.io%2Fportainer%2Fagent"
+        },
+        {
+          "@id": "pkg:oci/compose-unpacker?repository_url=index.docker.io%2Fportainer%2Fcompose-unpacker"
+        },
+        {
+          "@id": "pkg:oci/portainer-ce?repository_url=index.docker.io%2Fportainerci%2Fportainer-ce"
+        },
+        {
+          "@id": "pkg:oci/portainer-ee?repository_url=index.docker.io%2Fportainerci%2Fportainer-ee"
+        },
+        {
+          "@id": "pkg:oci/agent?repository_url=index.docker.io%2Fportainerci%2Fagent"
+        },
+        {
+          "@id": "pkg:oci/compose-unpacker?repository_url=index.docker.io%2Fportainerci%2Fcompose-unpacker"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "CVE-2026-33748 lets a Git URL subdir fragment reach files outside the checked-out repository during a build. The flaw is in buildkitd's Git source checkout. Portainer uses BuildKit only as a client: the BuildKit packages linked into this image are the client, session, LLB definition and protocol-type packages, pulled in by github.com/docker/compose/v2. When a Compose stack with a build section is deployed, the build runs in the BuildKit builder of the target Docker Engine, not in this image. None of the BuildKit daemon packages (solver/llbsolver/ops, source/git, source/http, executor, frontend gateway server) are compiled into this image. Whether a host is affected depends on the BuildKit version in its Docker Engine, which Portainer does not ship; keep Docker Engine patched."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-61711",
+        "aliases": [
+          "GHSA-7236-3392-c5c6",
+          "GO-2026-6255"
+        ]
+      },
+      "timestamp": "2026-12-08T00:00:00Z",
+      "products": [
+        {
+          "@id": "pkg:docker/portainer/portainer-ce"
+        },
+        {
+          "@id": "pkg:docker/portainer/portainer-ee"
+        },
+        {
+          "@id": "pkg:docker/portainer/agent"
+        },
+        {
+          "@id": "pkg:docker/portainer/compose-unpacker"
+        },
+        {
+          "@id": "pkg:docker/portainerci/portainer-ce"
+        },
+        {
+          "@id": "pkg:docker/portainerci/portainer-ee"
+        },
+        {
+          "@id": "pkg:docker/portainerci/agent"
+        },
+        {
+          "@id": "pkg:docker/portainerci/compose-unpacker"
+        },
+        {
+          "@id": "pkg:oci/portainer-ce?repository_url=index.docker.io%2Fportainer%2Fportainer-ce"
+        },
+        {
+          "@id": "pkg:oci/portainer-ee?repository_url=index.docker.io%2Fportainer%2Fportainer-ee"
+        },
+        {
+          "@id": "pkg:oci/agent?repository_url=index.docker.io%2Fportainer%2Fagent"
+        },
+        {
+          "@id": "pkg:oci/compose-unpacker?repository_url=index.docker.io%2Fportainer%2Fcompose-unpacker"
+        },
+        {
+          "@id": "pkg:oci/portainer-ce?repository_url=index.docker.io%2Fportainerci%2Fportainer-ce"
+        },
+        {
+          "@id": "pkg:oci/portainer-ee?repository_url=index.docker.io%2Fportainerci%2Fportainer-ee"
+        },
+        {
+          "@id": "pkg:oci/agent?repository_url=index.docker.io%2Fportainerci%2Fagent"
+        },
+        {
+          "@id": "pkg:oci/compose-unpacker?repository_url=index.docker.io%2Fportainerci%2Fcompose-unpacker"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "CVE-2026-61711 lets a custom frontend disable Seccomp and AppArmor for a build container without the security.insecure entitlement. The flaw is in buildkitd's exec security-mode handling. Portainer uses BuildKit only as a client: the BuildKit packages linked into this image are the client, session, LLB definition and protocol-type packages, pulled in by github.com/docker/compose/v2. When a Compose stack with a build section is deployed, the build runs in the BuildKit builder of the target Docker Engine, not in this image. None of the BuildKit daemon packages (solver/llbsolver/ops, source/git, source/http, executor, frontend gateway server) are compiled into this image. Whether a host is affected depends on the BuildKit version in its Docker Engine, which Portainer does not ship; keep Docker Engine patched."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-61712",
+        "aliases": [
+          "GHSA-72x6-4j93-7w86",
+          "GO-2026-6256"
+        ]
+      },
+      "timestamp": "2026-12-08T00:00:00Z",
+      "products": [
+        {
+          "@id": "pkg:docker/portainer/portainer-ce"
+        },
+        {
+          "@id": "pkg:docker/portainer/portainer-ee"
+        },
+        {
+          "@id": "pkg:docker/portainer/agent"
+        },
+        {
+          "@id": "pkg:docker/portainer/compose-unpacker"
+        },
+        {
+          "@id": "pkg:docker/portainerci/portainer-ce"
+        },
+        {
+          "@id": "pkg:docker/portainerci/portainer-ee"
+        },
+        {
+          "@id": "pkg:docker/portainerci/agent"
+        },
+        {
+          "@id": "pkg:docker/portainerci/compose-unpacker"
+        },
+        {
+          "@id": "pkg:oci/portainer-ce?repository_url=index.docker.io%2Fportainer%2Fportainer-ce"
+        },
+        {
+          "@id": "pkg:oci/portainer-ee?repository_url=index.docker.io%2Fportainer%2Fportainer-ee"
+        },
+        {
+          "@id": "pkg:oci/agent?repository_url=index.docker.io%2Fportainer%2Fagent"
+        },
+        {
+          "@id": "pkg:oci/compose-unpacker?repository_url=index.docker.io%2Fportainer%2Fcompose-unpacker"
+        },
+        {
+          "@id": "pkg:oci/portainer-ce?repository_url=index.docker.io%2Fportainerci%2Fportainer-ce"
+        },
+        {
+          "@id": "pkg:oci/portainer-ee?repository_url=index.docker.io%2Fportainerci%2Fportainer-ee"
+        },
+        {
+          "@id": "pkg:oci/agent?repository_url=index.docker.io%2Fportainerci%2Fagent"
+        },
+        {
+          "@id": "pkg:oci/compose-unpacker?repository_url=index.docker.io%2Fportainerci%2Fcompose-unpacker"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "CVE-2026-61712 lets a crafted base image exhaust buildkitd memory while parsing passwd/group files. The vulnerable packages (solver/llbsolver/ops, executor/oci) are not linked into this image; govulncheck confirms. Portainer uses BuildKit only as a client: the BuildKit packages linked into this image are the client, session, LLB definition and protocol-type packages, pulled in by github.com/docker/compose/v2. When a Compose stack with a build section is deployed, the build runs in the BuildKit builder of the target Docker Engine, not in this image. None of the BuildKit daemon packages (solver/llbsolver/ops, source/git, source/http, executor, frontend gateway server) are compiled into this image. Whether a host is affected depends on the BuildKit version in its Docker Engine, which Portainer does not ship; keep Docker Engine patched."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2025-15558",
+        "aliases": [
+          "GHSA-p436-gjf2-799p",
+          "GO-2026-4610"
+        ]
+      },
+      "timestamp": "2026-12-08T00:00:00Z",
+      "products": [
+        {
+          "@id": "pkg:docker/portainer/portainer-ce"
+        },
+        {
+          "@id": "pkg:docker/portainer/portainer-ee"
+        },
+        {
+          "@id": "pkg:docker/portainer/agent"
+        },
+        {
+          "@id": "pkg:docker/portainer/compose-unpacker"
+        },
+        {
+          "@id": "pkg:docker/portainerci/portainer-ce"
+        },
+        {
+          "@id": "pkg:docker/portainerci/portainer-ee"
+        },
+        {
+          "@id": "pkg:docker/portainerci/agent"
+        },
+        {
+          "@id": "pkg:docker/portainerci/compose-unpacker"
+        },
+        {
+          "@id": "pkg:oci/portainer-ce?repository_url=index.docker.io%2Fportainer%2Fportainer-ce"
+        },
+        {
+          "@id": "pkg:oci/portainer-ee?repository_url=index.docker.io%2Fportainer%2Fportainer-ee"
+        },
+        {
+          "@id": "pkg:oci/agent?repository_url=index.docker.io%2Fportainer%2Fagent"
+        },
+        {
+          "@id": "pkg:oci/compose-unpacker?repository_url=index.docker.io%2Fportainer%2Fcompose-unpacker"
+        },
+        {
+          "@id": "pkg:oci/portainer-ce?repository_url=index.docker.io%2Fportainerci%2Fportainer-ce"
+        },
+        {
+          "@id": "pkg:oci/portainer-ee?repository_url=index.docker.io%2Fportainerci%2Fportainer-ee"
+        },
+        {
+          "@id": "pkg:oci/agent?repository_url=index.docker.io%2Fportainerci%2Fagent"
+        },
+        {
+          "@id": "pkg:oci/compose-unpacker?repository_url=index.docker.io%2Fportainerci%2Fcompose-unpacker"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "impact_statement": "CVE-2025-15558 is a Windows-only local privilege escalation in Docker CLI plugin discovery (defaultSystemPluginDirs in github.com/docker/cli/cli-plugins/manager), also reported against github.com/docker/compose/v2. Portainer uses Compose only as a library for stack deployment and never runs the Docker or Compose CLI or discovers CLI plugins. govulncheck call-graph analysis for linux and windows targets confirms defaultSystemPluginDirs is never reached. The compose/v2 entry in the Go vulnerability database covers the whole module, so govulncheck cannot assess it at function level."
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97050",
+        "aliases": [
+          "GO-2026-7038"
+        ]
+      },
+      "timestamp": "2026-12-17T00:00:00Z",
+      "products": [
+        {
+          "@id": "pkg:docker/portainer/portainer-ce"
+        },
+        {
+          "@id": "pkg:docker/portainer/portainer-ee"
+        },
+        {
+          "@id": "pkg:docker/portainer/agent"
+        },
+        {
+          "@id": "pkg:docker/portainer/compose-unpacker"
+        },
+        {
+          "@id": "pkg:docker/portainer/portainer-updater"
+        },
+        {
+          "@id": "pkg:docker/portainerci/portainer-ce"
+        },
+        {
+          "@id": "pkg:docker/portainerci/portainer-ee"
+        },
+        {
+          "@id": "pkg:docker/portainerci/agent"
+        },
+        {
+          "@id": "pkg:docker/portainerci/compose-unpacker"
+        },
+        {
+          "@id": "pkg:docker/portainerci/portainer-updater"
+        },
+        {
+          "@id": "pkg:oci/portainer-ce?repository_url=index.docker.io%2Fportainer%2Fportainer-ce"
+        },
+        {
+          "@id": "pkg:oci/portainer-ee?repository_url=index.docker.io%2Fportainer%2Fportainer-ee"
+        },
+        {
+          "@id": "pkg:oci/agent?repository_url=index.docker.io%2Fportainer%2Fagent"
+        },
+        {
+          "@id": "pkg:oci/compose-unpacker?repository_url=index.docker.io%2Fportainer%2Fcompose-unpacker"
+        },
+        {
+          "@id": "pkg:oci/portainer-updater?repository_url=index.docker.io%2Fportainer%2Fportainer-updater"
+        },
+        {
+          "@id": "pkg:oci/portainer-ce?repository_url=index.docker.io%2Fportainerci%2Fportainer-ce"
+        },
+        {
+          "@id": "pkg:oci/portainer-ee?repository_url=index.docker.io%2Fportainerci%2Fportainer-ee"
+        },
+        {
+          "@id": "pkg:oci/agent?repository_url=index.docker.io%2Fportainerci%2Fagent"
+        },
+        {
+          "@id": "pkg:oci/compose-unpacker?repository_url=index.docker.io%2Fportainerci%2Fcompose-unpacker"
+        },
+        {
+          "@id": "pkg:oci/portainer-updater?repository_url=index.docker.io%2Fportainerci%2Fportainer-updater"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "CVE-2026-97050 (GO-2026-7038) is excessive memory use from unused JSON decoding errors in encoding/json and encoding/json/v2. Only Go 1.27.0 to 1.27.4 are affected (Go CNA). In Go 1.26 the affected option exists only in the experimental encoding/json v2 code, which is compiled only with GOEXPERIMENT=jsonv2. Portainer 2.45 binaries are built with Go 1.26 without that experiment, so the vulnerable code is not present."
+    }
+  ]
+}
